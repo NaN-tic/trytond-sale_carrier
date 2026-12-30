@@ -6,17 +6,14 @@ msgctxt "field:party.party,carrier:"
 msgid "Carrier"
 msgstr "Transportista"
 
-#, fuzzy
 msgctxt "field:party.party,carriers:"
 msgid "Carriers"
 msgstr "Transportistas"
 
-#, fuzzy
 msgctxt "field:party.party-carrier,carrier:"
 msgid "Carrier"
 msgstr "Transportista"
 
-#, fuzzy
 msgctxt "field:party.party-carrier,party:"
 msgid "Party"
 msgstr "Tercero"
@@ -40,3 +37,107 @@ msgstr "Tercero - Transportista"
 msgctxt "model:sale.configuration.sale_carrier,name:"
 msgid "Sale Configuration Sale Carrier"
 msgstr "Configuración de la venta transportista venta"
+
+msgctxt "field:carrier,carrier_cost_method:"
+msgid "Carrier Cost Method"
+msgstr "Método de cálculo del coste del transportista"
+
+msgctxt "field:carrier,carrier_product:"
+msgid "Carrier Product"
+msgstr "Producto del transportista"
+
+msgctxt "field:carrier,party:"
+msgid "Party"
+msgstr "Tercero"
+
+msgctxt "field:carrier.selection,carrier:"
+msgid "Carrier"
+msgstr "Transportista"
+
+msgctxt "field:carrier.selection,from_country:"
+msgid "From Country"
+msgstr "País de origen"
+
+msgctxt "field:carrier.selection,to_country:"
+msgid "To Country"
+msgstr "País de destino"
+
+msgctxt "help:carrier,carrier_cost_method:"
+msgid "Method to compute carrier cost."
+msgstr "Método para calcular el coste del transportista."
+
+msgctxt "help:carrier,carrier_product:"
+msgid "The product to invoice the carrier service."
+msgstr "El producto para facturar el servicio de transporte."
+
+msgctxt "help:carrier,party:"
+msgid "The party which represents the carrier."
+msgstr "El tercero que representa al transportista."
+
+msgctxt "help:carrier.selection,carrier:"
+msgid "The selected carrier."
+msgstr "El transportista seleccionado."
+
+msgctxt "help:carrier.selection,from_country:"
+msgid ""
+"Apply only when shipping from this country.\n"
+"Leave empty for any countries."
+msgstr ""
+"Se aplica solo a los envíos desde este país.\n"
+"Deje el campo en blanco para cualquier país."
+
+msgctxt "help:carrier.selection,to_country:"
+msgid ""
+"Apply only when shipping to this country.\n"
+"Leave empty for any countries."
+msgstr ""
+"Se aplica solo a los envíos a este país.\n"
+"Deje el campo en blanco para cualquier país."
+
+msgctxt "model:carrier,name:"
+msgid "Carrier"
+msgstr "Transportista"
+
+msgctxt "model:carrier.selection,name:"
+msgid "Carrier Selection"
+msgstr "Selección del transportista"
+
+msgctxt "model:ir.action,name:act_carrier_form"
+msgid "Carriers"
+msgstr "Transportistas"
+
+msgctxt "model:ir.action,name:act_carrier_selection_form"
+msgid "Carrier Selection"
+msgstr "Selección del transportista"
+
+msgctxt "model:ir.ui.menu,name:menu_carrier"
+msgid "Carrier"
+msgstr "Transportista"
+
+msgctxt "model:ir.ui.menu,name:menu_carrier_form"
+msgid "Carriers"
+msgstr "Transportistas"
+
+msgctxt "model:ir.ui.menu,name:menu_carrier_selection"
+msgid "Carrier Selection"
+msgstr "Selección del transportista"
+
+msgctxt "model:party.party-carrier,string:"
+msgid "Party - Carrier"
+msgstr "Tercero - Transportista"
+
+msgctxt "model:res.group,name:group_carrier_admin"
+msgid "Carrier Administration"
+msgstr "Administración de transportistas"
+
+msgctxt "model:sale.configuration.sale_carrier,string:"
+msgid "Sale Configuration Sale Carrier"
+msgstr "Transportista de la configuración de ventas"
+
+msgctxt "selection:carrier,carrier_cost_method:"
+msgid "Product Price"
+msgstr "Precio del producto"
+
+msgctxt "view:carrier.selection:"
+msgid "Criteria"
+msgstr "Criterio"
