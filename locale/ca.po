@@ -97,3 +97,47 @@ msgstr "Preu producte"
 msgctxt "view:carrier.selection:"
 msgid "Criteria"
 msgstr "Criteri"
+
+msgctxt "field:party.party,carrier:"
+msgid "Carrier"
+msgstr "Transportista"
+
+msgctxt "field:party.party,carriers:"
+msgid "Carriers"
+msgstr "Transportistes"
+
+msgctxt "field:party.party-carrier,carrier:"
+msgid "Carrier"
+msgstr "Transportista"
+
+msgctxt "field:party.party-carrier,party:"
+msgid "Party"
+msgstr "Tercer"
+
+msgctxt "field:sale.configuration,sale_carrier:"
+msgid "Default Carrier"
+msgstr "Transportista per omissió"
+
+msgctxt "field:sale.configuration.sale_carrier,company:"
+msgid "Company"
+msgstr "Empresa"
+
+msgctxt "field:sale.configuration.sale_carrier,sale_carrier:"
+msgid "Default Carrier"
+msgstr "Transportista per omissió"
+
+msgctxt "model:party.party-carrier,name:"
+msgid "Party - Carrier"
+msgstr "Tercer - Transportista"
+
+msgctxt "model:party.party-carrier,string:"
+msgid "Party - Carrier"
+msgstr "Tercer - Transportista"
+
+msgctxt "model:sale.configuration.sale_carrier,name:"
+msgid "Sale Configuration Sale Carrier"
+msgstr "Transportista de la configuració de vendes"
+
+msgctxt "model:sale.configuration.sale_carrier,string:"
+msgid "Sale Configuration Sale Carrier"
+msgstr "Transportista de la configuració de vendes"
